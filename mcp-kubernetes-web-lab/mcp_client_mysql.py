@@ -12,7 +12,7 @@ MCP_URL = os.getenv("MCP_URL", "http://mcp-server:8000/mcp")
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://ollama.default.svc.cluster.local:11434/api/chat")
 MODEL = os.getenv("MODEL", "gemma4:26b")
 
-class Question(BaseModel):
+class Question(BaseModel):  
     question: str = Field(min_length=1, max_length=1000)
 
 async def ollama(prompt, json_mode=False):
