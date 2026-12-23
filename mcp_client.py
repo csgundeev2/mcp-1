@@ -11,7 +11,8 @@ from mcp.client.stdio import stdio_client
 # Ollama URL on the GPU Server
 # ========================================
 
-OLLAMA_URL = "http://localhost:15000/api/chat"
+# OLLAMA_URL = "http://localhost:15000/api/chat"
+OLLAMA_URL = "http://localhost:11434/api/chat"
 
 MODEL = "gemma4:26b"
 

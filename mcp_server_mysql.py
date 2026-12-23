@@ -24,9 +24,9 @@ def get_db_connection():
     return mysql.connector.connect(
         host="localhost",
         port=13306,
-        user="stud01",
-        password="stud01",
-        database="stud01"
+        user="stud06",
+        password="stud06",
+        database="stud06"
     )
 # def get_db_connection():
 

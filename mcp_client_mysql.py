@@ -16,7 +16,8 @@ server_params = StdioServerParameters(
     args=[str(server_path)]
 )
 
-OLLAMA_URL = "http://localhost:15000/api/chat"
+# OLLAMA_URL = "http://localhost:15000/api/chat"
+OLLAMA_URL = "http://localhost:11434/api/chat"
 MODEL = "gemma4:26b"
 
 
